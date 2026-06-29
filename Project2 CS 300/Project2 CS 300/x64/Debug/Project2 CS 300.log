@@ -1,0 +1,3 @@
+﻿  ProjectTwo.cpp
+C:\Users\arian\OneDrive - SNHU\Classes\Project2 CS 300\Project2 CS 300\ProjectTwo.cpp(140,23): error C2137: empty character constant
+C:\Users\arian\OneDrive - SNHU\Classes\Project2 CS 300\Project2 CS 300\ProjectTwo.cpp(141,5): error C2146: syntax error: missing ';' before identifier 'root'
